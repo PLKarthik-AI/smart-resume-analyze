@@ -1,0 +1,2 @@
+export function improveSummary(summary=""){return `${summary.trim()} Focused on building practical software projects, solving technical problems and continuously improving development skills.`;}
+export function grammarSuggestions(text=""){const tips=[];if(/\bvery\b/i.test(text))tips.push("Replace vague intensifiers such as 'very' with measurable language.");if(text.length>500)tips.push("Consider shortening long sentences for readability.");if(!/[.!?]$/.test(text.trim()))tips.push("Add punctuation at the end.");return tips;}

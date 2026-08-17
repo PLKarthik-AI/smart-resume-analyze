@@ -1,0 +1,1 @@
+export function atsAnalyze(data,job=""){const text=JSON.stringify(data).toLowerCase();const words=[...new Set((job.toLowerCase().match(/[a-z][a-z+#.-]{2,}/g)||[]))];const matched=words.filter(x=>text.includes(x));return {score:words.length?Math.round(matched.length/words.length*100):50,matched,missing:words.filter(x=>!text.includes(x)).slice(0,20)};}

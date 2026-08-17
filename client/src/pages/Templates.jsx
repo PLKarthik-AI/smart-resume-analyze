@@ -1,0 +1,2 @@
+import {useResume} from "../context/ResumeContext"; import TemplateSelector from "../components/TemplateSelector";
+export default function Templates(){const {resume,update}=useResume();return <div className="page"><div className="page-title"><span className="eyebrow">15 DESIGNS</span><h1>Choose your style</h1><p>Pick a template in the builder and customize the accent color.</p></div><TemplateSelector selected={resume.template} onSelect={t=>update("template",t)}/></div>}
